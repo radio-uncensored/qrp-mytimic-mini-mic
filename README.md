@@ -41,7 +41,7 @@ Full details are in Part 2 (linked below).
 
 ## Compatibility
 
-Values were chosen using the published QMX schematic from QRP Labs. Results should not be assumed to apply to other radios that use the same TRS pinout.
+Component values were chosen using the published QMX schematic from QRP Labs. Results should not be assumed to apply to other radios that use the same TRS pinout.
 
 ## Oscilloscope measurements
 
