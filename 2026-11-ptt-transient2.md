@@ -6,7 +6,10 @@
 
 [Part 1](2026-11-ptt-transient.md) demonstrated that when activating the PTT circuit, a transient couples onto the Ring.
 
-This document examines how the TRS cable contributes towards this, and whether other cables demonstrate a measurable difference.
+This test examines how the choice of TRS cable can make a measurable difference.
+
+Typically, TRS cables are chosen for their size, flexibility, how well they coil and how they feel in the hand - their electrical characteristics are also worth considering.
+
 
 ## Cables tested
 
@@ -20,7 +23,7 @@ Three cables were tested, each 1 m long:
 | --- | --- | --- | --- |
 | Control | As Part 1 | Consumer headphone cable; no datasheet | 1 m |
 | Cable A | CPC | 3 twisted cores, no screen, Ø 3.0 mm | 1 m |
-| Cable B | CPC | 2 cores, overall foil and copper screen, Ø 4.0 mm | 1 m |
+| Cable B | CPC | 2 cores, foil and copper screen, Ø 4.0 mm | 1 m |
 
 ## Measurement setup
 
@@ -34,21 +37,21 @@ The QMX was powered from a bench supply at 12.00 V.
 
 ## Test results 1: Control cable
 
-An excursion of ≈ −500 mV appeared on every PTT press, matching Part 1 and confirming that the measurement is repeatable.
+An excursion of ≈ −500 mV, matching test results in Part 1, confirming that the measurement is repeatable.
 
 ![Control PCB with the control cable, PTT into dummy load](captures/control_cable.png)
 *Control PCB, control cable. Excursion ≈ −500 mV, as in Part 1.*
 
 ## Test results 2: CPC cable A
 
-This cable reduced the excursion reduced by more than half, to ≈ −200 mV.
+This cable reduced the excursion reduced by more than half, to ≈ −200 mV. Its PVC sheath is not as flexible as the control cable, though it is still very light and compact in construction.
 
 ![Control PCB with CPC cable A, PTT into dummy load](captures/CABLE1.png)
 *Control PCB, CPC cable A. Excursion ≈ −200 mV.*
 
 ## Test results 3: CPC cable B
 
-This cable reduced the excursion reduced further, to ≈ −125 mV. Whilst it offers improved resistance to coupling, its physical construction makes it less desirable for portable QRP operation.
+This cable reduced the excursion reduced further, to ≈ −125 mV. Whilst it offers improved resistance to coupling, its physical construction might be less desirable for portable QRP operation due to its bulky TRS connectors and additional weight.
 
 ![Control PCB with CPC cable B, PTT into dummy load](captures/CABLE2.png)
 *Control PCB, CPC cable B. Excursion ≈ −125 mV.*
@@ -60,9 +63,11 @@ This cable reduced the excursion reduced further, to ≈ −125 mV. Whilst it of
 ![](captures/cable_a_section.svg)
 
 
-**Cable B:** two insulated cores, each 10 × 0.10 mm copper, inside an overall screen of aluminium foil and 32 × 0.10 mm copper, in a 4.0 mm PVC jacket. The screen carries the Sleeve, surrounding both cores. Cross section below:
+**Cable B:** two insulated cores, each 10 × 0.10 mm copper, in a figure of 8 configuration. A screen of aluminium foil and 32 × 0.10 mm copper, in a 4.0 mm PVC jacket. The screen carries the Sleeve, surrounding both cores. Cross section below:
 
 ![](captures/cable_b_section.svg)
+
+The TRS connectors themselves are not described in either datasheet.
 
 ## Summary
 
@@ -72,12 +77,10 @@ This cable reduced the excursion reduced further, to ≈ −125 mV. Whilst it of
 | Cable A | ≈ -200 mV | ≈ 2.4× lower (≈ 8 dB) |
 | Cable B | ≈ -125 mV | ≈ 4× lower (≈ 12 dB) |
 
-The choice of TRS cable affects how much of the PTT transient couples onto the Ring. None of the cables tested removed it entirely; for comparison, the MyTiMic PCB in Part 1 reduced it below a −24 mV trigger threshold.
+The choice of TRS cable has an influence on transients measured in this test. None of the cables tested removed it entirely. For comparison, the MyTiMic PCB in Part 1 reduces those transients below a −24 mV trigger threshold. 
 
-This document covers Ring transients only. Further tests could assess other aspects of performance, such as RF interference.
+This test covers Ring transients only. Further testing will assess other aspects of performance, such as RF interference.
 
-Typical consumer TRS cables do not offer data sheets - their construction may therefore vary between batches/suppliers.
-
-Typically, TRS cables are chosen for their size, flexibility, how well they coil and how they feel in the hand. This test demonstrates that their electrical characteristics also matter.
+Typical consumer TRS cables do not offer data sheets - their construction and performance may vary between batches/suppliers.
 
 ---
