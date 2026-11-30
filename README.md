@@ -87,7 +87,7 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
 <div class="section-header">Note</div>
 
 <div class="callout">
-  <p style="margin:0 0 8px 0;">The default, compact 1 m cable (3 mm OD) has been tested (see bench measurements). A screened option is available, which isn't as portable (+20g, physically larger) - <strong>please leave a note with your order if you'd prefer the screened option shipped with your kit.</strong></p>
+  <p style="margin:0 0 8px 0;">The default, cable is a compact 1 m cable (Cable A, see bench measurements). A screened no-cost option (Cable B) is available.
 </div>
 
 <div class="section-header">What's in the BOX</div>
