@@ -81,13 +81,13 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>RF bypass capacitor (C0G).</li>
   <li>Stitched ground planes.</li>
   <li>Threaded 3.5 mm jack, secured to the shell.</li>
-  <li>Nylon PA12S shell, secured with an M3 screw.</li>
+  <li>Nylon PA 12 S shell, secured with an M3 screw.</li>
 </ul>
 
 <div class="section-header">Note</div>
 
 <div class="callout">
-  <p style="margin:0 0 8px 0;">The default, cable is a compact 1 m cable (Cable A, see bench measurements). A screened no-cost option (Cable B) is available.
+  <p style="margin:0 0 8px 0;">The default cable is a compact 1 m cable (Cable A, see bench measurements). A screened no-cost option (Cable B) is available.</p>
 </div>
 
 <div class="section-header">What's in the BOX</div>
@@ -96,7 +96,7 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>MyTiMic PCB (assembled)</li>
   <li>PUI AOM-5024L-HD-F-R electret capsule</li>
   <li>Short silicone wires</li>
-  <li>3D Printed housing, MJF PA12S</li>
+  <li>MJF PA 12 S nylon housing</li>
   <li>Thin foam tape (6 mm x 1 mm) to wrap the capsule</li>
   <li>1 × M3 countersunk 10 mm screw</li>
   <li>1 × compact TRS cable (no cost option: screened)</li>
