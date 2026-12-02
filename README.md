@@ -47,8 +47,8 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
 
 | Date | Link |
 | --- | --- |
-| November 2026 | [Investigating PTT transients - Part 1: PCB](2026-11-ptt-transient.md) |
-| November 2026 | [Investigating PTT transients - Part 2: TRS cables](2026-11-ptt-transient2.md) |
+| November 2026 | [Investigating PTT transients - Part 1: PCB](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient.html)<br>https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient.html |
+| November 2026 | [Investigating PTT transients - Part 2: TRS cables](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient2.html)<br>https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient2.html |
 
 ---
 
@@ -102,4 +102,3 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>1 × compact TRS cable (no cost option: screened)</li>
 </ul>
 <p style="font-size:13px; color:#333; margin: 8px 0;"><strong>Soldering required:</strong> two short wires from the PCB to the electret capsule (connect as marked on the PCB).</p>
-
