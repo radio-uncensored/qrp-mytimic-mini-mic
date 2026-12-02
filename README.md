@@ -2,7 +2,7 @@
 
 A compact microphone for the QRP Labs QMX / QMX+.
 
-**Store listing:** [M9OMS MyTiMic](https://m9oms.com/product/mytimic_v_1-microphone/)
+**Store listing:** [M9OMS MyTiMic](https://m9oms.com/product/mytimic_v_1-microphone/) – https://m9oms.com/product/mytimic_v_1-microphone/
 
 
 ---
