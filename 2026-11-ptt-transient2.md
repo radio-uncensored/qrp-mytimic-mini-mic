@@ -1,10 +1,10 @@
 # Investigating PTT transients: Part 2
 
-**M9OMS MyTiMic** · Oscilloscope measurements, November 2026 · [Back to README](README.md) · [Part 1](2026-11-ptt-transient.md)
+**M9OMS MyTiMic** · Oscilloscope measurements, November 2026 · [Back to README](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/) · [Part 1](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient.html)
 
 ## Background
 
-[Part 1](2026-11-ptt-transient.md) demonstrated that when activating the PTT circuit, a transient couples onto the Ring.
+[Part 1](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient.html) demonstrated that when activating the PTT circuit, a transient couples onto the Ring.
 
 This test examines how the choice of TRS cable can make a measurable difference.
 
