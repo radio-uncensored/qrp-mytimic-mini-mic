@@ -2,7 +2,7 @@
 
 A compact microphone for the QRP Labs QMX / QMX+.
 
-**Store listing:** [M9OMS MyTiMic](https://m9oms.com/product/mytimic_v_1-microphone/) – https://m9oms.com/product/mytimic_v_1-microphone/
+**Store listing:** [M9OMS MyTiMic](https://m9oms.com/product/mytimic_v_1-microphone/)
 
 
 ---
@@ -102,3 +102,4 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>1 × compact TRS cable (no cost option: screened)</li>
 </ul>
 <p style="font-size:13px; color:#333; margin: 8px 0;"><strong>Soldering required:</strong> two short wires from the PCB to the electret capsule (connect as marked on the PCB).</p>
+
