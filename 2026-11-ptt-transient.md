@@ -1,6 +1,6 @@
 # Investigating PTT transients - Part 1
 
-**M9OMS MyTiMic** · Oscilloscope measurements, November 2026 · [Back to README](README.md) · [Part 2](2026-11-ptt-transient2.md)
+**M9OMS MyTiMic** · Oscilloscope measurements, November 2026 · [Back to README](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/) · [Part 2](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient2.html)
 
 ## Possible cause of false “G” detection
 
@@ -95,10 +95,9 @@ The additional components reduced coupled spikes on the Ring below the −24 mV 
 
 ## Future tests
 
-The performance of various TRS cables will be established using the same test method in [Part 2](2026-11-ptt-transient2.md).
+The performance of various TRS cables will be established using the same test method in [Part 2](https://radio-uncensored.github.io/qrp-mytimic-mini-mic/2026-11-ptt-transient2.html).
 
 The control PCB includes stitched ground planes - not typically implemented on marketplace mics. The control PCB will be compared to marketplace boards to establish whether they differ.
 
 ---
-
 
