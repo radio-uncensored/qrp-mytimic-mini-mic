@@ -13,10 +13,6 @@ A compact microphone for the QRP Labs QMX / QMX+.
 - RF bypass capacitor (C0G)
 - Stitched ground planes
 
-## Why the PTT filter?
-
-Some QMX users report a false "G" (GPS protection) indication when keying up with a PTT microphone.
-
 This repository investigates the effectiveness of adding an RC filter to the PTT line, to reduce coupling onto the Ring. TRS cables are also compared, to show how much the cable itself contributes.
 
 ## Measurements so far
