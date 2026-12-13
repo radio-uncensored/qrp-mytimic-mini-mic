@@ -75,6 +75,7 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>PTT debounce filter (≥26 dB transient reduction, bench tested).</li>
   <li>RF bypass capacitor (C0G).</li>
   <li>Stitched ground planes.</li>
+  <li>Foam wrap: isolates the capsule from the housing.</li>
   <li>Threaded 3.5 mm jack, secured to the shell.</li>
   <li>Nylon PA 12 S shell, secured with an M3 screw.</li>
 </ul>
@@ -92,8 +93,8 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
   <li>PUI AOM-5024L-HD-F-R electret capsule</li>
   <li>Short silicone wires</li>
   <li>MJF PA 12 S nylon housing</li>
-  <li>Thin foam tape (6 mm x 1 mm) to wrap the capsule</li>
-  <li>1 × M3 countersunk 10 mm screw</li>
+  <li>Thin foam tape (6 mm x 1 mm) to wrap and isolate the capsule</li>
+  <li>1 × M3 countersunk 8 mm screw</li>
   <li>1 × compact TRS cable (no cost option: screened)</li>
 </ul>
 <p style="font-size:13px; color:#333; margin: 8px 0;"><strong>Soldering required:</strong> two short wires from the PCB to the electret capsule (connect as marked on the PCB).</p>
