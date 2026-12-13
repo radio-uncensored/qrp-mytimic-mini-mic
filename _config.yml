@@ -1,7 +1,7 @@
 title: "M9OMS"
 description: >-
-  MyTiMic mini mic for the QRP Labs QMX. PTT transient filtering and scope
-  test results, for portable SSB (POTA/SOTA).
+  MyTiMic QRP mic for the QMX/QMX+. PTT transient filtering and scope test
+  results, for portable SSB (POTA/SOTA).
 
 url: "https://radio-uncensored.github.io"
 baseurl: "/qrp-mytimic-mini-mic"
@@ -22,8 +22,8 @@ defaults:
   - scope:
       path: "README.md"
     values:
-      title: "M9OMS MyTiMic - PTT Mini Mic for the QRP Labs QMX"
-      description: "MyTiMic mini mic for the QRP Labs QMX. PTT transient filtering and scope test results, for portable SSB (POTA/SOTA)."
+      title: "M9OMS MyTiMic - QRP Mic with PTT Filter for the QMX/QMX+"
+      description: "MyTiMic QRP mic for the QMX/QMX+, with PTT transient filtering and RF bypassing. Scope test results."
   - scope:
       path: "2026-11-ptt-transient.md"
     values:
@@ -38,4 +38,4 @@ defaults:
 # Google: Search Console > Add property (URL prefix) > HTML tag (the content="..." value).
 webmaster_verifications:
   bing: "B8FDCB19B66032EF011B60EA4D224A21"
-  # google: "PASTE_GOOGLE_META_TOKEN_HERE"
+  # google: ""
