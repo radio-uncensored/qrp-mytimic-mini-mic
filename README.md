@@ -53,7 +53,6 @@ Component values were chosen using the published QMX schematic from QRP Labs. Re
 ---
 
 <div class="intro">
-  <p><strong>LAUNCHING SOON.</strong></p>
   <p><strong>MyTiMic</strong> is a robust pocket-sized <strong>microphone</strong>, designed for portable operating.</p>
 
 <table>
